@@ -1,0 +1,6 @@
+{
+  "name": "AR Glasses Try-On and Face Shape Analyzer",
+  "description": "An augmented reality try-on application for glasses that uses real-time webcam video and face shape analysis powered by the Gemini API to recommend ideal frame styles.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
